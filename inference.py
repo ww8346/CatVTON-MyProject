@@ -14,7 +14,7 @@ class InferenceDataset(Dataset):
         self.args = args
     
         self.vae_processor = VaeImageProcessor(vae_scale_factor=8) 
-        self.mask_processor = VaeImageProcessor(vae_scale_factor=8, do_normalize=False, do_binarize=True, do_convert_grayscale=True) 
+        self.mask_processor = VaeImageProcessor(vae_scale_factor=8, do_normalize=False, ) 
         self.data = self.load_data()
     
     def load_data(self):

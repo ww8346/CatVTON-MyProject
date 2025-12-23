@@ -166,7 +166,7 @@ class AutoMasker:
         self.schp_processor_atr = SCHP(ckpt_path=os.path.join(schp_ckpt, 'exp-schp-201908301523-atr.pth'), device=device)
         self.schp_processor_lip = SCHP(ckpt_path=os.path.join(schp_ckpt, 'exp-schp-201908261155-lip.pth'), device=device)
         
-        self.mask_processor = VaeImageProcessor(vae_scale_factor=8, do_normalize=False, do_binarize=True, do_convert_grayscale=True)
+        self.mask_processor = VaeImageProcessor(vae_scale_factor=8, do_normalize=False, )
 
     def process_densepose(self, image_or_path):
         return self.densepose_processor(image_or_path, resize=1024)

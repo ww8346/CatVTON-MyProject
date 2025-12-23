@@ -112,7 +112,7 @@ pipeline = CatVTONPipeline(
     device='cuda'
 )
 # AutoMasker
-mask_processor = VaeImageProcessor(vae_scale_factor=8, do_normalize=False, do_binarize=True, do_convert_grayscale=True)
+mask_processor = VaeImageProcessor(vae_scale_factor=8, do_normalize=False, )
 automasker = AutoMasker(
     densepose_ckpt=os.path.join(repo_path, "DensePose"),
     schp_ckpt=os.path.join(repo_path, "SCHP"),
