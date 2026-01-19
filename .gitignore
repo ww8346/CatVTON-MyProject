@@ -12,3 +12,16 @@ densepose_
 playground.py
 output
 model/cloth_masker_segformer.py
+# Python缓存
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 测试输出
+test_frames_sequence/
+test_video_output/
+video_test.log
+
+# 个人配置
+.vscode/
+.idea/

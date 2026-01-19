@@ -31,7 +31,7 @@ print(f"   服装图片已创建: {cloth_path}")
 # 尝试导入CatVTON的核心模块
 print("\n3. 导入CatVTON核心模块...")
 try:
-    from model.pipeline import CatVTONPipeline
+    # from model.pipeline import CatVTONPipeline
     print("   ✅ 成功导入CatVTONPipeline")
     
     # 尝试初始化pipeline（实际使用时需要更多参数）

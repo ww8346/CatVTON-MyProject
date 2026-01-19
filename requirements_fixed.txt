@@ -1,0 +1,22 @@
+torch==2.4.0
+torchvision==0.19.0 
+accelerate==0.31.0
+diffusers==0.25.0  # 指定一个稳定版本，而不是最新版
+matplotlib==3.9.1
+numpy==1.26.4
+opencv-python-headless==4.10.0.84  # 修改为 headless 版本
+pillow==10.3.0
+PyYAML==6.0.1
+scipy==1.13.1
+setuptools==51.0.0
+scikit-image==0.24.0
+tqdm==4.66.4
+transformers==4.46.3
+fvcore==0.1.5.post20221221
+cloudpickle==3.0.0
+omegaconf==2.3.0
+pycocotools==2.0.8
+av==12.3.0
+gradio==4.41.0
+peft==0.17.0  # 指定确切版本
+huggingface_hub>=0.34.0,<2.0
